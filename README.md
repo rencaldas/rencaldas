@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" alt="Renato Azevedo Caldas profile banner" width="100%" />
 
 <br />
-
+ 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rencaldas/rencaldas/output/github-contribution-grid-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rencaldas/rencaldas/output/github-contribution-grid.svg" />
