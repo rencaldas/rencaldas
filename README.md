@@ -10,7 +10,7 @@
   <img alt="Grid de contribuições do GitHub em tons de azul" src="https://raw.githubusercontent.com/rencaldas/rencaldas/output/github-contribution-grid.svg" width="100%" />
 </picture>
  
-<br /><br />
+<br /><br /> 
 
 <a href="https://www.linkedin.com/in/rencaldas/"><img src="./assets/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="40" height="40" /></a>&nbsp;
 <a href="https://github.com/rencaldas"><img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" width="40" height="40" /></a>&nbsp;
